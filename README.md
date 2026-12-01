@@ -5,7 +5,7 @@
 🌐 **Situs kursus:** https://fikaparamita04.github.io/moocasg.github.io/
 ▶️ **[Mulai dari sini](00_Mulai_di_Sini.ipynb)**
 
-Repositori ini berisi notebook pendamping MOOC *Analisis Sekuen Genomik*: alur analisis data *next-generation sequencing* (NGS) dari read mentah sampai varian prioritas. Notebook memuat perintah *command line* yang dibahas di video dan modul [WS_Varcal_25](https://fikaparamita04.github.io/moocasg.github.io/). Tugas mandiri peserta dikerjakan di **[Galaxy](https://galaxy-main.usegalaxy.org)**, yang menjalankan perangkat lunak yang sama lewat peramban.
+Repositori ini berisi notebook pendamping MOOC *Analisis Sekuen Genomik*: alur analisis data *next-generation sequencing* (NGS) dari read mentah sampai varian prioritas. Notebook memuat perintah *command line* yang dibahas di video dan [modul](https://fikaparamita04.github.io/moocasg.github.io/). Tugas mandiri peserta dikerjakan di **[Galaxy](https://galaxy-main.usegalaxy.org)**, yang menjalankan perangkat lunak yang sama lewat peramban.
 
 ## Isi materi
 
