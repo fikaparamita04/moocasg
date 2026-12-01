@@ -5,7 +5,7 @@ subtitle: "Program Doktor Ilmu Biomedik FKUI · 1 SKS · daring"
 
 Ikuti topik secara berurutan. Untuk setiap topik: kerjakan **pre-test** (Google Form), tonton video (YouTube) sambil membaca notebook pendampingnya, kerjakan **tugas mandiri di [Galaxy](https://galaxy-main.usegalaxy.org)** dan kirim luarannya, lalu kerjakan **post-test** (Google Form). Semua tautan formulir, data latihan, dan diskusi ada di [Tautan Kursus](tautan.qmd).
 
-Notebook memuat perintah *command line* yang dibahas di video dan modul [WS_Varcal_25](https://github.com/fikaparamita04/WS_Varcal_25). Tugas mandiri dikerjakan di Galaxy, yang menjalankan perangkat lunak yang sama lewat peramban.
+Notebook memuat perintah *command line* yang dibahas di video. Tugas mandiri dikerjakan di Galaxy, yang menjalankan perangkat lunak yang sama lewat peramban.
 
 ## Sebelum kursus
 
