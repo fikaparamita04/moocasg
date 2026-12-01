@@ -9,12 +9,12 @@ Repositori ini berisi notebook pendamping MOOC *Analisis Sekuen Genomik*: alur a
 
 ## Alur setiap topik
 
-**pre-test (OCI) → maksimal 3 video ≤ 15 menit + notebook → tugas mandiri di Galaxy → post-test (OCI)**
+**pre-test → maksimal 3 video ≤ 15 menit + notebook → tugas mandiri di Galaxy → post-test**
 
 ## Isi materi
 
 | Minggu | Topik | Notebook | Narasumber |
-|---|---|---|---|
+|---|---|---|-----|
 | 1 | Pre-course: orientasi, akun Galaxy, pemilihan proyek | [00_Mulai_di_Sini](00_Mulai_di_Sini.ipynb) | Dr. apt. Rafika Indah Paramita, M.Farm. |
 | 1 | 1. Linux dan Galaxy untuk Analisis Genomik | [Topik1_Linux_Galaxy](Topik1_Linux_Galaxy/index.ipynb) | Dr. Linda Erlina, M.Farm |
 | 2 | 2. Format Data NGS (FASTA, FASTQ, SAM/BAM/CRAM, VCF/BCF) | [Topik2_Format_Data](Topik2_Format_Data/index.ipynb) | Dr. Linda Erlina, M.Farm |
