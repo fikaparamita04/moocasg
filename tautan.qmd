@@ -13,16 +13,29 @@ Video berada di YouTube dengan status *unlisted* (tidak muncul di pencarian). **
 
 Semua formulir mencatat email Anda; masuk dengan akun Google sebelum mengisi.
 
-<!-- GANTI tabel di bawah ini dengan teks dari sheet "Daftar Tautan" hasil skrip Buat_Google_Forms_MOOC_ASG.gs -->
-
 | Minggu | Kegiatan | Formulir |
 |---|---|---|
-| Pre-course | Pendaftaran dan pilihan proyek | *(tautan menyusul)* |
-| Minggu 1–6 | Pre-test Topik n | *(tautan menyusul)* |
-| Minggu 1–6 | Tugas mandiri Topik n | *(tautan menyusul)* |
-| Minggu 1–6 | Post-test Topik n | *(tautan menyusul)* |
-| Minggu 7–8 | Laporan proyek | *(tautan menyusul)* |
-| Minggu 8 | Penilaian sejawat | *(tautan menyusul)* |
+| Pre-course | Pendaftaran | [](https://docs.google.com/forms/d/e/1FAIpQLSdnX-XpLcb1WpIbDWRYx2lvnC-5-hUvtYKQK6Wkt7V_z3o_tg/viewform) |
+| Minggu 1 | Pre-test | [](https://docs.google.com/forms/d/e/1FAIpQLSdDsx77VJ-Up7wSzaEDX4yBQ6y3keDZrjP0QiI0CFNzA8LQSA/viewform) |
+| Minggu 1 | Tugas | [](https://docs.google.com/forms/d/e/1FAIpQLSewT6HtroHzT3kX6CR08dcxuoTM0EZrxgJnAAZAM6D6Shn9iA/viewform) |
+| Minggu 1 | Post-test | [](https://docs.google.com/forms/d/e/1FAIpQLSekk7x-25x3DTmuVu6SocZvolb7cpPqz_VXnROuCRz1DlVnuw/viewform) |
+| Minggu 2 | Pre-test | [](https://docs.google.com/forms/d/e/1FAIpQLSeDg-UAkmtKdInS_SFAvkrpXoSaD0RwCWO042_lBYEFHxrELA/viewform) |
+| Minggu 2 | Tugas | [](https://docs.google.com/forms/d/e/1FAIpQLSex2UY2O4Nbpcb1SZAKimDlCgfAzukantVt75BsYjJE-8fj1Q/viewform) |
+| Minggu 2 | Post-test | [](https://docs.google.com/forms/d/e/1FAIpQLScfpUy4Z3PVVCR8RY7WU7E7i4uq6vKZASfxqYfA8L7vB78m4A/viewform) |
+| Minggu 3 | Pre-test | [](https://docs.google.com/forms/d/e/1FAIpQLSfRMePBrd9oz7YYwgQIyBHjvaDEwcNFbq95MlYWP-qDKSsbkA/viewform) |
+| Minggu 3 | Tugas | [](https://docs.google.com/forms/d/e/1FAIpQLScPYGLA7TZOe_b1yPKlOY8Xv4lMvn9FGzItcUD6axggotoY7g/viewform) |
+| Minggu 3 | Post-test | [](https://docs.google.com/forms/d/e/1FAIpQLSc5BREoRsi1ZhblLIeyWdM_j-5fBBVy84RiByQJQtrz4ZGmIA/viewform) |
+| Minggu 4 | Pre-test | [](https://docs.google.com/forms/d/e/1FAIpQLScEmpNHAtgW8sU8Nfdg0Yw5CCT2k4shAlPLnSWPfRcVwSnfcA/viewform) |
+| Minggu 4 | Tugas | [](https://docs.google.com/forms/d/e/1FAIpQLSdDkVGV_N9-pyfF5E30Ww_03lA2QtFpQTF0_e40ghTo2YG96A/viewform) |
+| Minggu 4 | Post-test | [](https://docs.google.com/forms/d/e/1FAIpQLSeUXMcsrPX7FE1TIMjdLW-FrhPT2EByZrXD_MYRBw71ZR7slw/viewform) |
+| Minggu 5 | Pre-test | [](https://docs.google.com/forms/d/e/1FAIpQLSdMsxDwCD4Nm2ehRPb00geuc68uuY5Wk67Q_2y9DNeMJrGFlg/viewform) |
+| Minggu 5 | Tugas | [](https://docs.google.com/forms/d/e/1FAIpQLSc3LFVAntIWZBxVKvwvchWP0a-0zS8ouP-zMogKvLKxO18_1g/viewform) |
+| Minggu 5 | Post-test | [](https://docs.google.com/forms/d/e/1FAIpQLSeO6EPQKvl8OqPEteF5EKXsqIC21WQvnjfsPxmJ8j1855XgyA/viewform) |
+| Minggu 6 | Pre-test | [](https://docs.google.com/forms/d/e/1FAIpQLSch65fdnXGBgwpSzZrXpUCboynb3BEFrbsO8yqtzchT8AQpaA/viewform) |
+| Minggu 6 | Tugas | [](https://docs.google.com/forms/d/e/1FAIpQLSc1FVJxfYChB2zstWo150y_f603PbKraiSmVWEBpW2XOiTtCg/viewform) |
+| Minggu 6 | Post-test | [](https://docs.google.com/forms/d/e/1FAIpQLSe9QJObhII65SZY-jFLOUTBbC3qJkOHtMCmmIT0mePXWi9giQ/viewform) |
+| Minggu 7–8 | Laporan proyek | [](https://docs.google.com/forms/d/e/1FAIpQLSeXwiPAzy8KymY5Z7Ee-5utFf0xrofks4sLFe0UTUM6HSMfOg/viewform) |
+
 
 **Aturan penilaian:** post-test setiap topik minimal 70% (≥ 7 dari 10 soal). Post-test boleh diulang; nilai tertinggi yang dipakai. Pre-test hanya untuk mengukur pengetahuan awal.
 
@@ -34,10 +47,12 @@ Salin tautan berikut ke **Upload → Paste/Fetch data** di Galaxy.
 
 | Berkas | Dipakai di | Tautan |
 |---|---|---|
-| BRCA40_1.fastq.gz, BRCA40_2.fastq.gz | Topik 1, 3 | <https://tinyurl.com/moocasg-pdib> |
-| BRCA40.sorted.bam | Topik 2 | <https://tinyurl.com/moocasg-pdib> |
-| BRCA40_snp.vcf | Topik 2 | <https://tinyurl.com/moocasg-pdib> |
-| ClinVar GRCh38 (VCF) | Topik 6 | <https://tinyurl.com/moocasg-pdib> |
+| BRCA40_1.fastq.gz, BRCA40_2.fastq.gz | Topik 1, 3 | *(tautan menyusul)* |
+| BRCA40.sorted.bam | Topik 2 | *(tautan menyusul)* |
+| BRCA40_snp.vcf | Topik 2 | *(tautan menyusul)* |
+| ClinVar GRCh38 (VCF) | Topik 6 | <https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar.vcf.gz> |
+
+Data latihan kecil untuk Topik 2 dan 6 juga tersedia di [folder `data/` repositori](https://github.com/fikaparamita04/moocasg.github.io/tree/main/data).
 
 ## Diskusi dan sesi sinkron
 
