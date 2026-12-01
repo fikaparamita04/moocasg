@@ -1,0 +1,147 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - 00_Mulai_di_Sini.ipynb
+    - "Topik*/*.ipynb"
+    - Proyek_Analisis.ipynb
+  resources:
+    - data/**
+
+lang: id
+
+website:
+  title: "MOOC Analisis Sekuen Genomik"
+  site-url: https://fikaparamita04.github.io/moocasg.github.io/
+  repo-url: https://github.com/fikaparamita04/moocasg.github.io
+  repo-actions: [source, issue]
+  open-graph: true
+  page-navigation: true
+  navbar:
+    background: light
+    pinned: true
+    left:
+      - href: index.qmd
+        text: Beranda
+      - href: 00_Mulai_di_Sini.ipynb
+        text: Mulai di Sini
+      - text: Topik
+        menu:
+          - href: Topik1_Linux_Galaxy/index.ipynb
+            text: "1. Linux dan Galaxy"
+          - href: Topik2_Format_Data/index.ipynb
+            text: "2. Format Data NGS"
+          - href: Topik3_Unduh_Data_QC/index.ipynb
+            text: "3. Unduh Data dan QC"
+          - href: Topik4_Penjajaran/index.ipynb
+            text: "4. Penjajaran Read"
+          - href: Topik5_Pemanggilan_Varian/index.ipynb
+            text: "5. Pemanggilan Varian"
+          - href: Topik6_Anotasi_Interpretasi/index.ipynb
+            text: "6. Anotasi dan Interpretasi"
+      - href: Proyek_Analisis.ipynb
+        text: Proyek
+    right:
+      - text: Galaxy
+        href: https://galaxy-main.usegalaxy.org
+      - icon: github
+        href: https://github.com/fikaparamita04/moocasg.github.io
+        aria-label: GitHub
+  sidebar:
+    style: docked
+    search: true
+    collapse-level: 1
+    contents:
+      - text: "Beranda"
+        href: index.qmd
+      - text: "Mulai di Sini"
+        href: 00_Mulai_di_Sini.ipynb
+      - section: "1. Linux dan Galaxy"
+        contents:
+          - text: "Peta Topik 1"
+            href: Topik1_Linux_Galaxy/index.ipynb
+          - text: "1.1 Sistem Berkas Linux"
+            href: Topik1_Linux_Galaxy/1.1_Sistem_Berkas_Linux.ipynb
+          - text: "1.2 Perintah Dasar dan FASTQ"
+            href: Topik1_Linux_Galaxy/1.2_Perintah_Dasar_dan_FASTQ.ipynb
+          - text: "1.3 Demo: Pengenalan Galaxy"
+            href: Topik1_Linux_Galaxy/1.3_Demo_Pengenalan_Galaxy.ipynb
+      - section: "2. Format Data NGS"
+        contents:
+          - text: "Peta Topik 2"
+            href: Topik2_Format_Data/index.ipynb
+          - text: "2.1 FASTA, FASTQ, VCF"
+            href: Topik2_Format_Data/2.1_FASTA_FASTQ_VCF.ipynb
+          - text: "2.2 SAM, BAM, CRAM"
+            href: Topik2_Format_Data/2.2_SAM_BAM_CRAM.ipynb
+          - text: "2.3 Demo: samtools dan bcftools"
+            href: Topik2_Format_Data/2.3_Demo_samtools_bcftools.ipynb
+          - text: "Jawaban Latihan Topik 2"
+            href: Topik2_Format_Data/Jawaban_Topik2.ipynb
+      - section: "3. Unduh Data dan QC"
+        contents:
+          - text: "Peta Topik 3"
+            href: Topik3_Unduh_Data_QC/index.ipynb
+          - text: "3.1 Sumber Data dan Genom Rujukan"
+            href: Topik3_Unduh_Data_QC/3.1_Sumber_Data_dan_Genom_Rujukan.ipynb
+          - text: "3.2 Metrik QC dan Trimming"
+            href: Topik3_Unduh_Data_QC/3.2_Metrik_QC_dan_Trimming.ipynb
+          - text: "3.3 Demo: Unduh, FastQC, Trimmomatic"
+            href: Topik3_Unduh_Data_QC/3.3_Demo_Unduh_FastQC_Trimmomatic.ipynb
+      - section: "4. Penjajaran Read"
+        contents:
+          - text: "Peta Topik 4"
+            href: Topik4_Penjajaran/index.ipynb
+          - text: "4.1 Konsep Penjajaran dan BWA-MEM"
+            href: Topik4_Penjajaran/4.1_Konsep_Penjajaran_BWA_MEM.ipynb
+          - text: "4.2 Pasca-Penjajaran dan IGV"
+            href: Topik4_Penjajaran/4.2_Pasca_Penjajaran_dan_IGV.ipynb
+          - text: "4.3 Demo: BWA-MEM sampai IGV"
+            href: Topik4_Penjajaran/4.3_Demo_BWA_sampai_IGV.ipynb
+      - section: "5. Pemanggilan Varian"
+        contents:
+          - text: "Peta Topik 5"
+            href: Topik5_Pemanggilan_Varian/index.ipynb
+          - text: "5.1 Prinsip Variant Calling"
+            href: Topik5_Pemanggilan_Varian/5.1_Prinsip_Variant_Calling.ipynb
+          - text: "5.2 Kualitas Varian dan VCF"
+            href: Topik5_Pemanggilan_Varian/5.2_Kualitas_Varian_dan_VCF.ipynb
+          - text: "5.3 Demo: bcftools dan IGV"
+            href: Topik5_Pemanggilan_Varian/5.3_Demo_bcftools_dan_IGV.ipynb
+      - section: "6. Anotasi dan Interpretasi"
+        contents:
+          - text: "Peta Topik 6"
+            href: Topik6_Anotasi_Interpretasi/index.ipynb
+          - text: "6.1 Anotasi dan Penyaringan"
+            href: Topik6_Anotasi_Interpretasi/6.1_Anotasi_dan_Penyaringan.ipynb
+          - text: "6.2 ACMG, VarSome, AlphaGenome"
+            href: Topik6_Anotasi_Interpretasi/6.2_Interpretasi_ACMG_VarSome_AlphaGenome.ipynb
+          - text: "6.3 Demo: VCF ke Varian Prioritas"
+            href: Topik6_Anotasi_Interpretasi/6.3_Demo_Dari_VCF_ke_Varian_Prioritas.ipynb
+      - text: "Proyek Analisis (Minggu 7–8)"
+        href: Proyek_Analisis.ipynb
+  page-footer:
+    left: "MOOC Analisis Sekuen Genomik · Program Doktor Ilmu Biomedik FKUI"
+    right: "Sebagian materi diadaptasi dari WCS Genome Sequence Analysis Standardised Resources (CC BY 4.0)"
+  search:
+    location: navbar
+    type: textbox
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    toc: true
+    toc-location: right
+    toc-title: "Di halaman ini"
+    toc-depth: 3
+    code-copy: true
+    code-overflow: wrap
+    anchor-sections: true
+    smooth-scroll: true
+    fig-align: center
+    link-external-newwindow: true
+
+execute:
+  enabled: false

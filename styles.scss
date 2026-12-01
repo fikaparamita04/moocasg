@@ -1,0 +1,81 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-family-monospace: "JetBrains Mono", ui-monospace, Menlo, monospace;
+$font-size-root: 17px;
+$line-height-base: 1.7;
+$headings-font-weight: 700;
+
+$asg-primary: #1f4e6b;   // biru tua, sama dengan slide kursus
+$asg-accent:  #2a9d8f;
+$asg-ink:     #1d2733;
+$asg-muted:   #5b6775;
+$asg-surface: #f4f7f9;
+$asg-border:  #dde4ea;
+
+$primary: $asg-primary;
+$body-color: $asg-ink;
+$link-color: $asg-primary;
+$border-radius: .6rem;
+$navbar-bg: #ffffff;
+$navbar-fg: $asg-ink;
+$navbar-hl: $asg-primary;
+$sidebar-bg: $asg-surface;
+$sidebar-fg: $asg-muted;
+$sidebar-hl: $asg-primary;
+$footer-bg: $asg-surface;
+$footer-fg: $asg-muted;
+$code-color: #a8461f;
+$code-block-bg: #f3f5f8;
+$code-block-border-left: $asg-primary;
+
+/*-- scss:rules --*/
+.navbar { border-bottom: 1px solid $asg-border; }
+
+.hero {
+  background: linear-gradient(135deg, $asg-primary 0%, #2f6f8f 60%, $asg-accent 100%);
+  color: #fff;
+  border-radius: 1rem;
+  padding: 3rem 2.5rem;
+  margin: 1rem 0 2.5rem;
+  h1 { color: #fff; font-size: 2.4rem; line-height: 1.2; margin: .6rem 0 1rem; border: 0; }
+  p { color: rgba(255,255,255,.92); font-size: 1.1rem; max-width: 46rem; }
+  .btn { margin: .4rem .5rem 0 0; font-weight: 600; }
+  .btn-light { color: $asg-primary; }
+  .btn-outline-light:hover { color: $asg-primary; }
+}
+.badge-pill {
+  display: inline-block; padding: .2rem .8rem; border-radius: 999px;
+  background: rgba(255,255,255,.18); font-size: .85rem; font-weight: 600; letter-spacing: .02em;
+}
+
+.card-grid {
+  display: grid; gap: 1rem; margin: 1rem 0 2rem;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+a.asg-card {
+  display: block; text-decoration: none; color: $asg-ink;
+  background: #fff; border: 1px solid $asg-border; border-radius: .8rem;
+  padding: 1.2rem 1.3rem; transition: box-shadow .15s, transform .15s, border-color .15s;
+  .num { display: inline-block; font-size: .8rem; font-weight: 700; color: $asg-accent; letter-spacing: .05em; text-transform: uppercase; }
+  h3 { font-size: 1.1rem; margin: .3rem 0 .4rem; color: $asg-primary; }
+  p { font-size: .93rem; color: $asg-muted; margin: 0; }
+  .who { display: block; margin-top: .6rem; font-size: .8rem; color: $asg-muted; }
+  &:hover { border-color: $asg-primary; box-shadow: 0 6px 18px rgba(31,78,107,.12); transform: translateY(-2px); }
+}
+
+.flow {
+  display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 1rem 0 2rem;
+  span { background: $asg-surface; border: 1px solid $asg-border; border-radius: 999px; padding: .35rem .9rem; font-weight: 600; font-size: .92rem; }
+  i { color: $asg-muted; }
+}
+
+blockquote { border-left: 4px solid $asg-accent; background: $asg-surface; padding: .6rem 1rem; border-radius: 0 .5rem .5rem 0; }
+details { background: $asg-surface; border: 1px solid $asg-border; border-radius: .5rem; padding: .5rem .9rem; margin: .5rem 0 1rem; }
+details summary { cursor: pointer; font-weight: 600; color: $asg-primary; }
+table { font-size: .93rem; }
+
+@media (max-width: 600px) {
+  .hero { padding: 2rem 1.2rem; h1 { font-size: 1.8rem; } }
+}

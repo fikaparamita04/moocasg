@@ -1,0 +1,36 @@
+---
+title: "MOOC Analisis Sekuen Genomik"
+subtitle: "Program Doktor Ilmu Biomedik FKUI · 1 SKS · daring"
+---
+
+Ikuti topik secara berurutan. Untuk setiap topik: kerjakan **pre-test** di OCI, tonton video sambil membaca notebook pendampingnya, kerjakan **tugas mandiri di [Galaxy](https://galaxy-main.usegalaxy.org)**, lalu kerjakan **post-test**.
+
+Notebook memuat perintah *command line* yang dibahas di video dan modul [WS_Varcal_25](https://github.com/fikaparamita04/WS_Varcal_25). Tugas mandiri dikerjakan di Galaxy, yang menjalankan perangkat lunak yang sama lewat peramban.
+
+## Sebelum kursus
+
+- [Mulai di Sini: orientasi, akun Galaxy, dan pemilihan proyek](00_Mulai_di_Sini.ipynb)
+- [Galaxy](https://galaxy-main.usegalaxy.org) · [Galaxy Training Network](https://training.galaxyproject.org)
+
+## Topik
+
+| Minggu | Topik | Kuliah 1 | Kuliah 2 | Demo + tugas mandiri |
+|---|---|---|---|---|
+| 1 | [Linux dan Galaxy](Topik1_Linux_Galaxy/index.ipynb) | [1.1 Sistem berkas Linux](Topik1_Linux_Galaxy/1.1_Sistem_Berkas_Linux.ipynb) | [1.2 Perintah dasar dan FASTQ](Topik1_Linux_Galaxy/1.2_Perintah_Dasar_dan_FASTQ.ipynb) | [1.3 Pengenalan Galaxy](Topik1_Linux_Galaxy/1.3_Demo_Pengenalan_Galaxy.ipynb) |
+| 2 | [Format data NGS](Topik2_Format_Data/index.ipynb) | [2.1 FASTA, FASTQ, VCF](Topik2_Format_Data/2.1_FASTA_FASTQ_VCF.ipynb) | [2.2 SAM, BAM, CRAM](Topik2_Format_Data/2.2_SAM_BAM_CRAM.ipynb) | [2.3 samtools dan bcftools](Topik2_Format_Data/2.3_Demo_samtools_bcftools.ipynb) |
+| 3 | [Unduh data dan QC](Topik3_Unduh_Data_QC/index.ipynb) | [3.1 Sumber data dan genom rujukan](Topik3_Unduh_Data_QC/3.1_Sumber_Data_dan_Genom_Rujukan.ipynb) | [3.2 Metrik QC dan trimming](Topik3_Unduh_Data_QC/3.2_Metrik_QC_dan_Trimming.ipynb) | [3.3 Unduh, FastQC, Trimmomatic](Topik3_Unduh_Data_QC/3.3_Demo_Unduh_FastQC_Trimmomatic.ipynb) |
+| 4 | [Penjajaran read](Topik4_Penjajaran/index.ipynb) | [4.1 Konsep penjajaran, BWA-MEM](Topik4_Penjajaran/4.1_Konsep_Penjajaran_BWA_MEM.ipynb) | [4.2 Pasca-penjajaran dan IGV](Topik4_Penjajaran/4.2_Pasca_Penjajaran_dan_IGV.ipynb) | [4.3 BWA-MEM sampai IGV](Topik4_Penjajaran/4.3_Demo_BWA_sampai_IGV.ipynb) |
+| 5 | [Pemanggilan varian](Topik5_Pemanggilan_Varian/index.ipynb) | [5.1 Prinsip variant calling](Topik5_Pemanggilan_Varian/5.1_Prinsip_Variant_Calling.ipynb) | [5.2 Kualitas varian dan VCF](Topik5_Pemanggilan_Varian/5.2_Kualitas_Varian_dan_VCF.ipynb) | [5.3 bcftools dan IGV](Topik5_Pemanggilan_Varian/5.3_Demo_bcftools_dan_IGV.ipynb) |
+| 6 | [Anotasi dan interpretasi](Topik6_Anotasi_Interpretasi/index.ipynb) | [6.1 Anotasi dan penyaringan](Topik6_Anotasi_Interpretasi/6.1_Anotasi_dan_Penyaringan.ipynb) | [6.2 ACMG, VarSome, AlphaGenome](Topik6_Anotasi_Interpretasi/6.2_Interpretasi_ACMG_VarSome_AlphaGenome.ipynb) | [6.3 VCF ke varian prioritas](Topik6_Anotasi_Interpretasi/6.3_Demo_Dari_VCF_ke_Varian_Prioritas.ipynb) |
+
+Jawaban latihan Topik 2: [Jawaban_Topik2](Topik2_Format_Data/Jawaban_Topik2.ipynb)
+
+## Proyek (minggu 7–8)
+
+- [Templat laporan proyek analisis](Proyek_Analisis.ipynb)
+- Pilihan BioProject: [PRJNA606794](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA606794), [PRJNA644607](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA644607), [PRJNA801361](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA801361), [PRJNA319560](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA319560), [PRJNA416395](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA416395). Maksimal 10 sampel, ≤ 500 MB per sampel.
+
+## Narasumber
+
+- Dr. Linda Erlina, M.Farm (Topik 1–3)
+- Dr. apt. Rafika Indah Paramita, M.Farm. (pre-course, Topik 4–6)
