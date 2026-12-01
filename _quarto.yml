@@ -3,6 +3,7 @@ project:
   output-dir: _site
   render:
     - index.qmd
+    - tautan.qmd
     - 00_Mulai_di_Sini.ipynb
     - "Topik*/*.ipynb"
     - Proyek_Analisis.ipynb
@@ -42,6 +43,8 @@ website:
             text: "6. Anotasi dan Interpretasi"
       - href: Proyek_Analisis.ipynb
         text: Proyek
+      - href: tautan.qmd
+        text: Tautan Kursus
     right:
       - text: Galaxy
         href: https://galaxy-main.usegalaxy.org
@@ -57,6 +60,8 @@ website:
         href: index.qmd
       - text: "Mulai di Sini"
         href: 00_Mulai_di_Sini.ipynb
+      - text: "Tautan Kursus"
+        href: tautan.qmd
       - section: "1. Linux dan Galaxy"
         contents:
           - text: "Peta Topik 1"

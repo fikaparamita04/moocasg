@@ -1,0 +1,51 @@
+---
+title: "Tautan Kursus"
+subtitle: "Formulir, video, data latihan, dan diskusi"
+---
+
+Halaman ini memuat semua tautan kegiatan kursus. Kerjakan formulir sesuai urutan minggu.
+
+## Video kuliah dan demo
+
+Video berada di YouTube dengan status *unlisted* (tidak muncul di pencarian). **Tautan video dikirim ke email peserta terdaftar** setelah Anda mengisi Formulir Pendaftaran dan Pilihan Proyek. Mohon tidak menyebarkan tautan video di luar peserta kursus.
+
+## Formulir (Google Forms)
+
+Semua formulir mencatat email Anda; masuk dengan akun Google sebelum mengisi.
+
+<!-- GANTI tabel di bawah ini dengan teks dari sheet "Daftar Tautan" hasil skrip Buat_Google_Forms_MOOC_ASG.gs -->
+
+| Minggu | Kegiatan | Formulir |
+|---|---|---|
+| Pre-course | Pendaftaran dan pilihan proyek | *(tautan menyusul)* |
+| Minggu 1–6 | Pre-test Topik n | *(tautan menyusul)* |
+| Minggu 1–6 | Tugas mandiri Topik n | *(tautan menyusul)* |
+| Minggu 1–6 | Post-test Topik n | *(tautan menyusul)* |
+| Minggu 7–8 | Laporan proyek | *(tautan menyusul)* |
+| Minggu 8 | Penilaian sejawat | *(tautan menyusul)* |
+
+**Aturan penilaian:** post-test setiap topik minimal 70% (≥ 7 dari 10 soal). Post-test boleh diulang; nilai tertinggi yang dipakai. Pre-test hanya untuk mengukur pengetahuan awal.
+
+## Data latihan untuk Galaxy
+
+Salin tautan berikut ke **Upload → Paste/Fetch data** di Galaxy.
+
+<!-- GANTI dengan tautan unduhan langsung (mis. Zenodo). Tautan Google Drive biasa tidak bisa diambil langsung oleh Galaxy. -->
+
+| Berkas | Dipakai di | Tautan |
+|---|---|---|
+| BRCA40_1.fastq.gz, BRCA40_2.fastq.gz | Topik 1, 3 | *(tautan menyusul)* |
+| BRCA40.sorted.bam | Topik 2 | *(tautan menyusul)* |
+| BRCA40_snp.vcf | Topik 2 | *(tautan menyusul)* |
+| ClinVar GRCh38 (VCF) | Topik 6 | <https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar.vcf.gz> |
+
+Data latihan kecil untuk Topik 2 dan 6 juga tersedia di [folder `data/` repositori](https://github.com/fikaparamita04/moocasg.github.io/tree/main/data).
+
+## Diskusi dan sesi sinkron
+
+- **Pertanyaan dan diskusi:** [GitHub Discussions](https://github.com/fikaparamita04/moocasg.github.io/discussions) (perlu akun GitHub gratis). Gunakan kategori sesuai topik.
+- **Sesi sinkron opsional (direkam):** minggu 1 (klinik penggunaan Galaxy) dan minggu 7 (klinik proyek). Jadwal dan tautan rapat dikirim lewat email.
+
+## Sertifikat
+
+Sertifikat diterbitkan tim pengelola modul untuk peserta yang menyelesaikan semua post-test (≥ 70%), semua tugas mandiri, laporan proyek, dan penilaian sejawat.
