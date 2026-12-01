@@ -3,7 +3,7 @@
 **Program Doktor Ilmu Biomedik, Fakultas Kedokteran Universitas Indonesia** · 1 SKS ·
 
 🌐 **Situs kursus:** https://fikaparamita04.github.io/moocasg.github.io/
-▶️ **[Mulai dari sini]**(00_Mulai_di_Sini.ipynb)
+▶️ **[Mulai dari sini](00_Mulai_di_Sini.ipynb)**
 
 Repositori ini berisi notebook pendamping MOOC *Analisis Sekuen Genomik*: alur analisis data *next-generation sequencing* (NGS) dari read mentah sampai varian prioritas. Notebook memuat perintah *command line* yang dibahas di video dan modul [WS_Varcal_25](https://github.com/fikaparamita04/WS_Varcal_25). Tugas mandiri peserta dikerjakan di **[Galaxy](https://galaxy-main.usegalaxy.org)**, yang menjalankan perangkat lunak yang sama lewat peramban.
 
