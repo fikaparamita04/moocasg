@@ -26,19 +26,6 @@ Setiap folder topik berisi `index.ipynb` (peta topik), satu notebook per video (
 
 Peserta memilih satu BioProject: PRJNA606794, PRJNA644607, PRJNA801361, PRJNA319560, atau PRJNA416395. Maksimal 10 sampel, ≤ 500 MB per sampel. Tugas Topik 3–6 dikerjakan pada sampel proyek tersebut.
 
-## Struktur repositori
-
-```
-├── 00_Mulai_di_Sini.ipynb
-├── Topik1_Linux_Galaxy/ … Topik6_Anotasi_Interpretasi/
-├── Proyek_Analisis.ipynb
-├── data/                                 data latihan Topik 2 dan 6
-├── index.qmd, _quarto.yml, styles.scss   halaman situs (Quarto)
-└── .github/workflows/publish.yml         membangun situs otomatis setiap push
-```
-
-Situs dibangun otomatis dengan [Quarto](https://quarto.org) setiap ada perubahan di branch `main`. Cukup sunting notebook atau `index.qmd`, lalu commit.
-
 ## Rujukan dan lisensi
 - [Galaxy Training Network](https://training.galaxyproject.org)
 - Sebagian materi diadaptasi dari [WCS Genome Sequence Analysis Standardised Resources](https://wcscourses.github.io/Genome-Sequence-Analysis-Standardised-Resources/) (CC BY 4.0).
