@@ -7,10 +7,6 @@
 
 Repositori ini berisi notebook pendamping MOOC *Analisis Sekuen Genomik*: alur analisis data *next-generation sequencing* (NGS) dari read mentah sampai varian prioritas. Notebook memuat perintah *command line* yang dibahas di video dan modul [WS_Varcal_25](https://fikaparamita04.github.io/moocasg.github.io/). Tugas mandiri peserta dikerjakan di **[Galaxy](https://galaxy-main.usegalaxy.org)**, yang menjalankan perangkat lunak yang sama lewat peramban.
 
-## Alur setiap topik
-
-**pre-test → maksimal 3 video ≤ 15 menit + notebook → tugas mandiri di Galaxy → post-test**
-
 ## Isi materi
 
 | Minggu | Topik | Notebook | Narasumber |
