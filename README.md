@@ -3,7 +3,7 @@
 **Program Doktor Ilmu Biomedik, Fakultas Kedokteran Universitas Indonesia** · 1 SKS · daring
 
 🌐 **Situs kursus:** https://fikaparamita04.github.io/moocasg.github.io/
-▶️ **[Mulai dari sini](00_Mulai_di_Sini.ipynb)**
+▶️ **Mulai dari sini:** [00_Mulai_di_Sini.ipynb](00_Mulai_di_Sini.ipynb)
 
 Repositori ini berisi notebook pendamping MOOC *Analisis Sekuen Genomik*: alur analisis data *next-generation sequencing* (NGS) dari read mentah sampai varian prioritas. Notebook memuat perintah *command line* yang dibahas di video. Tugas mandiri peserta dikerjakan di **[Galaxy](https://galaxy-main.usegalaxy.org)**, yang menjalankan perangkat lunak yang sama lewat peramban.
 
@@ -26,11 +26,24 @@ Tautan formulir, data latihan, dan diskusi: [Tautan Kursus](https://fikaparamita
 | 6 | 6. Anotasi, Penyaringan, dan Interpretasi Varian (SnpEff/SnpSift, ClinVar, ACMG/AMP, VarSome, AlphaGenome Atlas) | [Topik6_Anotasi_Interpretasi](Topik6_Anotasi_Interpretasi/index.ipynb) | Dr. apt. Rafika Indah Paramita, M.Farm. |
 | 7–8 | Proyek analisis dan laporan | [Proyek_Analisis](Proyek_Analisis.ipynb) | |
 
-Setiap folder topik berisi `index.ipynb` (peta topik), satu notebook per video (`n.1` dan `n.2` kuliah, `n.3` demo), dan tugas mandiri di akhir notebook demo. 
+Setiap folder topik berisi `index.ipynb` (peta topik), satu notebook per video (`n.1` dan `n.2` kuliah, `n.3` demo), dan tugas mandiri di akhir notebook demo. Data latihan kecil ada di folder [`data/`](data/).
 
 ## Proyek
 
 Peserta memilih satu BioProject: PRJNA606794, PRJNA644607, PRJNA801361, PRJNA319560, atau PRJNA416395. Maksimal 10 sampel, ≤ 500 MB per sampel. Tugas Topik 3–6 dikerjakan pada sampel proyek tersebut.
+
+## Struktur repositori
+
+```
+├── 00_Mulai_di_Sini.ipynb
+├── Topik1_Linux_Galaxy/ … Topik6_Anotasi_Interpretasi/
+├── Proyek_Analisis.ipynb
+├── data/                                 data latihan Topik 2 dan 6
+├── index.qmd, tautan.qmd, _quarto.yml, styles.scss   halaman situs (Quarto)
+└── .github/workflows/publish.yml         membangun situs otomatis setiap push
+```
+
+Situs dibangun otomatis dengan [Quarto](https://quarto.org) setiap ada perubahan di branch `main`. Cukup sunting notebook atau `index.qmd`, lalu commit.
 
 ## Rujukan dan lisensi
 
