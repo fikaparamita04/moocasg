@@ -5,7 +5,7 @@
 🌐 **Situs kursus:** https://fikaparamita04.github.io/moocasg.github.io/
 ▶️ **[Mulai dari sini](00_Mulai_di_Sini.ipynb)**
 
-Repositori ini berisi notebook pendamping MOOC *Analisis Sekuen Genomik*: alur analisis data *next-generation sequencing* (NGS) dari read mentah sampai varian prioritas. Notebook memuat perintah *command line* yang dibahas di video dan modul [WS_Varcal_25](https://github.com/fikaparamita04/WS_Varcal_25). Tugas mandiri peserta dikerjakan di **[Galaxy](https://galaxy-main.usegalaxy.org)**, yang menjalankan perangkat lunak yang sama lewat peramban.
+Repositori ini berisi notebook pendamping MOOC *Analisis Sekuen Genomik*: alur analisis data *next-generation sequencing* (NGS) dari read mentah sampai varian prioritas. Notebook memuat perintah *command line* yang dibahas di video dan modul [WS_Varcal_25](https://fikaparamita04.github.io/moocasg.github.io/). Tugas mandiri peserta dikerjakan di **[Galaxy](https://galaxy-main.usegalaxy.org)**, yang menjalankan perangkat lunak yang sama lewat peramban.
 
 ## Alur setiap topik
 
@@ -44,7 +44,5 @@ Peserta memilih satu BioProject: PRJNA606794, PRJNA644607, PRJNA801361, PRJNA319
 Situs dibangun otomatis dengan [Quarto](https://quarto.org) setiap ada perubahan di branch `main`. Cukup sunting notebook atau `index.qmd`, lalu commit.
 
 ## Rujukan dan lisensi
-
-- Modul GitHub [WS_Varcal_25](https://github.com/fikaparamita04/WS_Varcal_25)
 - [Galaxy Training Network](https://training.galaxyproject.org)
 - Sebagian materi diadaptasi dari [WCS Genome Sequence Analysis Standardised Resources](https://wcscourses.github.io/Genome-Sequence-Analysis-Standardised-Resources/) (CC BY 4.0).
