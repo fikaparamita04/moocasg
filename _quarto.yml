@@ -47,7 +47,7 @@ website:
         text: Tautan Kursus
     right:
       - text: Galaxy
-        href: https://galaxy-main.usegalaxy.org
+        href: https://usegalaxy.eu
       - icon: github
         href: https://github.com/fikaparamita04/moocasg
         aria-label: GitHub
