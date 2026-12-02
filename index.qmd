@@ -3,7 +3,7 @@ title: "MOOC Analisis Sekuen Genomik"
 subtitle: "Departemen Kimia Kedokteran dan Program Doktor Ilmu Biomedik FKUI · Non-kredit (45 JP) · daring"
 ---
 
-Ikuti topik secara berurutan. Untuk setiap topik: kerjakan **pre-test** (Google Form), tonton video (YouTube) sambil membaca notebook pendampingnya, kerjakan **tugas mandiri di [Galaxy](https://galaxy-main.usegalaxy.org)** dan kirim luarannya, lalu kerjakan **post-test** (Google Form). Semua tautan formulir, data latihan, dan diskusi ada di [Tautan Kursus](tautan.qmd).
+Ikuti topik secara berurutan. Untuk setiap topik: kerjakan **pre-test** (Google Form), tonton video (YouTube) sambil membaca notebook pendampingnya, kerjakan **tugas mandiri di [Galaxy](https://usegalaxy.eu)** dan kirim luarannya, lalu kerjakan **post-test** (Google Form). Semua tautan formulir, data latihan, dan diskusi ada di [Tautan Kursus](tautan.qmd).
 
 Notebook memuat perintah *command line* yang dibahas di video. Tugas mandiri dikerjakan di Galaxy, yang menjalankan perangkat lunak yang sama lewat peramban.
 
@@ -11,7 +11,7 @@ Notebook memuat perintah *command line* yang dibahas di video. Tugas mandiri dik
 
 - [Mulai di Sini: orientasi, akun Galaxy, dan pemilihan proyek](00_Mulai_di_Sini.ipynb)
 - [Tautan Kursus: formulir, data latihan, diskusi](tautan.qmd)
-- [Galaxy](https://galaxy-main.usegalaxy.org) · [Galaxy Training Network](https://training.galaxyproject.org)
+- [Galaxy](https://usegalaxy.eu) · [Galaxy Training Network](https://training.galaxyproject.org)
 
 ## Topik
 
