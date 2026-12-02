@@ -34,10 +34,10 @@ Salin tautan berikut ke **Upload → Paste/Fetch data** di Galaxy.
 
 | Berkas | Dipakai di | Tautan |
 |---|---|---|
-| BRCA40_1.fastq.gz, BRCA40_2.fastq.gz | Topik 1, 3 | <https://tinyurl.com/moocasg-pdib> |
-| BRCA40.sorted.bam | Topik 2 | <https://tinyurl.com/moocasg-pdib> |
-| BRCA40_snp.vcf | Topik 2 | <https://tinyurl.com/moocasg-pdib> |
-| ClinVar GRCh38 (VCF) | Topik 6 | <https://tinyurl.com/moocasg-pdib> |
+| BRCA40_1.fastq.gz, BRCA40_2.fastq.gz | Topik 1, 3 | [BRCA40_1.fastq.gz](https://drive.google.com/file/d/1cXFQP2pJwQs33IPYDqMe3UiTmBEiRbEE/view?usp=sharing) · [BRCA40_1.fastq.gz](https://drive.google.com/file/d/1tBYL2pVj37iuANSMaXTJlYViHM5gmbi-/view?usp=sharing) |
+| BRCA40.sorted.bam | Topik 2 | [BRCA40.sorted.bam](https://drive.google.com/file/d/1CS9Hn7hLACOTbSp53vg8bxRzV_RqMXMj/view?usp=sharing) |
+| BRCA40_snp.vcf | Topik 2 | [BRCA40_snp.vcf](https://drive.google.com/file/d/1sGBLmJ2nn1Jx02HnILiQ21O80WFb1pn1/view?usp=sharing) |
+| ClinVar GRCh38 (VCF) | Topik 6 | [ClinVar GRCh38](https://drive.google.com/file/d/1WDMfgNR9ITaM0K-GtGt6enGYuXgMFRN8/view?usp=sharing) |
 
 Data latihan kecil untuk Topik 2 dan 6 juga tersedia di [folder `data/` repositori](https://github.com/fikaparamita04/moocasg.github.io/tree/main/data).
 
