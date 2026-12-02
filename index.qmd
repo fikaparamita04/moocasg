@@ -24,8 +24,6 @@ Notebook memuat perintah *command line* yang dibahas di video. Tugas mandiri dik
 | 5 | [Pemanggilan varian](Topik5_Pemanggilan_Varian/index.ipynb) | [5.1 Prinsip variant calling](Topik5_Pemanggilan_Varian/5.1_Prinsip_Variant_Calling.ipynb) | [5.2 Kualitas varian dan VCF](Topik5_Pemanggilan_Varian/5.2_Kualitas_Varian_dan_VCF.ipynb) | [5.3 bcftools dan IGV](Topik5_Pemanggilan_Varian/5.3_Demo_bcftools_dan_IGV.ipynb) |
 | 6 | [Anotasi dan interpretasi](Topik6_Anotasi_Interpretasi/index.ipynb) | [6.1 Anotasi dan penyaringan](Topik6_Anotasi_Interpretasi/6.1_Anotasi_dan_Penyaringan.ipynb) | [6.2 ACMG, VarSome, AlphaGenome](Topik6_Anotasi_Interpretasi/6.2_Interpretasi_ACMG_VarSome_AlphaGenome.ipynb) | [6.3 VCF ke varian prioritas](Topik6_Anotasi_Interpretasi/6.3_Demo_Dari_VCF_ke_Varian_Prioritas.ipynb) |
 
-Jawaban latihan Topik 2: [Jawaban_Topik2](Topik2_Format_Data/Jawaban_Topik2.ipynb)
-
 ## Proyek (minggu 7–8)
 
 - [Templat laporan proyek analisis](Proyek_Analisis.ipynb)
