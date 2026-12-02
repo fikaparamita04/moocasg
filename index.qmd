@@ -1,6 +1,6 @@
 ---
 title: "MOOC Analisis Sekuen Genomik"
-subtitle: "Program Doktor Ilmu Biomedik FKUI · 1 SKS · daring"
+subtitle: "Program Doktor Ilmu Biomedik FKUI · Non-kredit (45 JP) · daring"
 ---
 
 Ikuti topik secara berurutan. Untuk setiap topik: kerjakan **pre-test** (Google Form), tonton video (YouTube) sambil membaca notebook pendampingnya, kerjakan **tugas mandiri di [Galaxy](https://galaxy-main.usegalaxy.org)** dan kirim luarannya, lalu kerjakan **post-test** (Google Form). Semua tautan formulir, data latihan, dan diskusi ada di [Tautan Kursus](tautan.qmd).
