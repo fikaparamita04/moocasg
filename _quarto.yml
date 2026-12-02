@@ -82,8 +82,6 @@ website:
             href: Topik2_Format_Data/2.2_SAM_BAM_CRAM.ipynb
           - text: "2.3 Demo: samtools dan bcftools"
             href: Topik2_Format_Data/2.3_Demo_samtools_bcftools.ipynb
-          - text: "Jawaban Latihan Topik 2"
-            href: Topik2_Format_Data/Jawaban_Topik2.ipynb
       - section: "3. Unduh Data dan QC"
         contents:
           - text: "Peta Topik 3"
