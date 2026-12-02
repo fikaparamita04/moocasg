@@ -11,7 +11,7 @@ Repositori ini berisi notebook pendamping MOOC *Analisis Sekuen Genomik*: alur a
 
 **pre-test (Google Form) → maksimal 3 video ≤ 15 menit (YouTube) + notebook → tugas mandiri di Galaxy → post-test (Google Form)**
 
-Tautan formulir, data latihan, dan diskusi: [Tautan Kursus](https://fikaparamita04.github.io/moocasg.github.io/tautan.html). Video dikirim ke email peserta terdaftar.
+Tautan formulir, data latihan, dan diskusi: [Tautan Kursus](https://fikaparamita04.github.io/moocasg/tautan.html). Video dikirim ke email peserta terdaftar.
 
 ## Isi materi
 
