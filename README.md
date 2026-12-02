@@ -1,6 +1,6 @@
 # MOOC Analisis Sekuen Genomik
 
-**Program Doktor Ilmu Biomedik, Fakultas Kedokteran Universitas Indonesia** · non-kredit (45 JP) · daring
+**Departemen Kimia Kedokteran dan Program Doktor Ilmu Biomedik, Fakultas Kedokteran Universitas Indonesia** · non-kredit (45 JP) · daring
 
 🌐 **Situs kursus:** https://fikaparamita04.github.io/moocasg.github.io/
 ▶️ **[Mulai dari sini](00_Mulai_di_Sini.ipynb)**
