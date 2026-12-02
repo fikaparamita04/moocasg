@@ -14,8 +14,8 @@ lang: id
 
 website:
   title: "MOOC Analisis Sekuen Genomik"
-  site-url: https://fikaparamita04.github.io/moocasg.github.io/
-  repo-url: https://github.com/fikaparamita04/moocasg.github.io
+  site-url: https://fikaparamita04.github.io/moocasg/
+  repo-url: https://github.com/fikaparamita04/moocasg
   repo-actions: [source, issue]
   open-graph: true
   page-navigation: true
