@@ -125,7 +125,7 @@ website:
       - text: "Proyek Analisis (Minggu 7–8)"
         href: Proyek_Analisis.ipynb
   page-footer:
-    left: "MOOC Analisis Sekuen Genomik · Departemen Kimia Kedokteran dan Program Doktor Ilmu Biomedik FKUI"
+    left: "MOOC Analisis Sekuen Genomik · Dept. Kimia Kedokteran dan Program Doktor Ilmu Biomedik FKUI"
     right: "Sebagian materi diadaptasi dari WCS Genome Sequence Analysis Standardised Resources (CC BY 4.0)"
   search:
     location: navbar
